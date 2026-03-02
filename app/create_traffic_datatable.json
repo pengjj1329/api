@@ -1,0 +1,9 @@
+{
+    "host": "db",
+    "port": 3306,
+    "db_user": "root",
+    "db_password": "anruo29pjj",
+    "db_name": "tls_traffic",  
+    "table_name": "tls_traffic1211",
+    "conversation_table_name": "tls_session1211"
+}

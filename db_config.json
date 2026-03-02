@@ -1,0 +1,11 @@
+{
+  "host": "db",
+  "port": 3306,
+  "user": "root",
+  "password": "anruo29pjj",
+  "database": "tls_traffic",
+  "session_table": "tls_session1211",
+  "traffic_table": "tls_traffic1211",
+  "keys_database": "tls_keys",
+  "keys_table": "tls_keys1211"
+}
